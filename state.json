@@ -1,13 +1,18 @@
 {
-  "AICITSS - Advanced Information Technology": {},
+  "AICITSS - Advanced Information Technology": {
+    "AICITSSAdvITT__INDORE_85 | 7-0-AM to 1-0-PM": {
+      "detail": "Batch No: AICITSSAdvITT__INDORE_85 | Available Seats: 0 | From Date: 16/12/2026 | To Date: 02/01/2027 | Batch Time: 7-0-AM to 1-0-PM | Pou Name: INDORE | Course: AICITSS - Advanced Information Technology | Open For: General | Registration Start Date: ",
+      "seats": "Available Seats: 0"
+    }
+  },
   "Advanced (ICITSS) MCS Course": {
     "AdvICITSSMCS__INDORE_78 | 10-30-AM to 5-30-PM": {
-      "detail": "Batch No: AdvICITSSMCS__INDORE_78 | Available Seats: 0 | From Date: 07/12/2026 | To Date: 24/12/2026 | Batch Time: 10-30-AM to 5-30-PM | Pou Name: INDORE | Course: Advanced (ICITSS) MCS Course | Open For: General",
-      "seats": "Available Seats: 0"
+      "detail": "Batch No: AdvICITSSMCS__INDORE_78 | Available Seats: 2 | From Date: 07/12/2026 | To Date: 24/12/2026 | Batch Time: 10-30-AM to 5-30-PM | Pou Name: INDORE | Course: Advanced (ICITSS) MCS Course | Open For: General",
+      "seats": "Available Seats: 2"
     },
     "AdvICITSSMCS__INDORE_79 | 10-30-AM to 5-30-PM": {
-      "detail": "Batch No: AdvICITSSMCS__INDORE_79 | Available Seats: 40 | From Date: 10/12/2026 | To Date: 29/12/2026 | Batch Time: 10-30-AM to 5-30-PM | Pou Name: INDORE | Course: Advanced (ICITSS) MCS Course | Open For: General",
-      "seats": "Available Seats: 40"
+      "detail": "Batch No: AdvICITSSMCS__INDORE_79 | Available Seats: 39 | From Date: 10/12/2026 | To Date: 29/12/2026 | Batch Time: 10-30-AM to 5-30-PM | Pou Name: INDORE | Course: Advanced (ICITSS) MCS Course | Open For: General",
+      "seats": "Available Seats: 39"
     }
   },
   "Advanced (ICITSS) MCS Course - Weekend": {}
